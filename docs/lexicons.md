@@ -28,6 +28,3 @@ This pack's sounds-like spellings come from observed dictation errors first. Lex
 
 This pack covers Indonesian and English only. Regional-language resources for other Indonesian languages are out of scope, so they are not inventoried here. If you dictate in another regional language, the same curation method applies: start from errors actually observed in your own dictation history, validate candidate spellings against a word list for that language, and only then add sounds-like entries.
 
-## On the "Google open-sourced Transcribe" claim
-
-Verified against primary sources in December 2026: Google released Gemini Transcribe 1 and Live 1 as hosted APIs only. Blog text contains zero occurrences of "open weights"; its two occurrences of "open source" refer to a partner's quoted benchmark. No model weights, no vocabulary file, and no new dataset were released by Google for Transcribe. The open-weights transcription models that week were Cohere Transcribe 2 and 2 Nano (Apache 2.0, 14 languages without Indonesian). `custom_vocabulary` in the Gemini API is a parameter the caller fills, up to 1,000 terms per request, which is how this pack's term lists would be used with a Gemini backend.
