@@ -1,0 +1,301 @@
+[
+  {
+    "term": "Qwen3 ASR",
+    "sounds_like": [
+      "qiwen",
+      "qn asr",
+      "3asr"
+    ]
+  },
+  {
+    "term": "Rust",
+    "sounds_like": [
+      "rusty",
+      "rush"
+    ]
+  },
+  {
+    "term": "OpenCode",
+    "sounds_like": [
+      "open code"
+    ]
+  },
+  {
+    "term": "iOS",
+    "sounds_like": [
+      "yos",
+      "y o s"
+    ]
+  },
+  {
+    "term": "Whisper",
+    "sounds_like": [
+      "whispered"
+    ]
+  },
+  {
+    "term": "Claude",
+    "sounds_like": [
+      "clod"
+    ]
+  },
+  {
+    "term": "Hex",
+    "sounds_like": [
+      "h e x"
+    ]
+  },
+  {
+    "term": "Vocabulary",
+    "sounds_like": [
+      "focabulari"
+    ]
+  },
+  {
+    "term": "homelab",
+    "sounds_like": [
+      "home lab"
+    ]
+  },
+  {
+    "term": "MacBook",
+    "sounds_like": [
+      "mac book"
+    ]
+  },
+  {
+    "term": "BNI",
+    "sounds_like": []
+  },
+  {
+    "term": "GitHub",
+    "sounds_like": [
+      "git hub"
+    ]
+  },
+  {
+    "term": "GitLab",
+    "sounds_like": [
+      "git lab"
+    ]
+  },
+  {
+    "term": "Gemini",
+    "sounds_like": []
+  },
+  {
+    "term": "Cursor",
+    "sounds_like": []
+  },
+  {
+    "term": "Anomaly",
+    "sounds_like": []
+  },
+  {
+    "term": "Anthropic",
+    "sounds_like": []
+  },
+  {
+    "term": "OpenAI",
+    "sounds_like": [
+      "open ai"
+    ]
+  },
+  {
+    "term": "ChatGPT",
+    "sounds_like": [
+      "chat gpt"
+    ]
+  },
+  {
+    "term": "Codex",
+    "sounds_like": []
+  },
+  {
+    "term": "Copilot",
+    "sounds_like": [
+      "co pilot"
+    ]
+  },
+  {
+    "term": "VS Code",
+    "sounds_like": [
+      "visual studio code"
+    ]
+  },
+  {
+    "term": "Docker",
+    "sounds_like": []
+  },
+  {
+    "term": "Podman",
+    "sounds_like": []
+  },
+  {
+    "term": "Kubernetes",
+    "sounds_like": []
+  },
+  {
+    "term": "Terraform",
+    "sounds_like": []
+  },
+  {
+    "term": "PostgreSQL",
+    "sounds_like": []
+  },
+  {
+    "term": "MySQL",
+    "sounds_like": []
+  },
+  {
+    "term": "MariaDB",
+    "sounds_like": []
+  },
+  {
+    "term": "SQLite",
+    "sounds_like": []
+  },
+  {
+    "term": "Redis",
+    "sounds_like": []
+  },
+  {
+    "term": "MongoDB",
+    "sounds_like": []
+  },
+  {
+    "term": "Supabase",
+    "sounds_like": []
+  },
+  {
+    "term": "Firebase",
+    "sounds_like": []
+  },
+  {
+    "term": "Cloudflare",
+    "sounds_like": []
+  },
+  {
+    "term": "Nginx",
+    "sounds_like": []
+  },
+  {
+    "term": "Laravel",
+    "sounds_like": []
+  },
+  {
+    "term": "PHP",
+    "sounds_like": []
+  },
+  {
+    "term": "Python",
+    "sounds_like": []
+  },
+  {
+    "term": "TypeScript",
+    "sounds_like": []
+  },
+  {
+    "term": "JavaScript",
+    "sounds_like": [
+      "java script"
+    ]
+  },
+  {
+    "term": "Node.js",
+    "sounds_like": [
+      "node js"
+    ]
+  },
+  {
+    "term": "Next.js",
+    "sounds_like": [
+      "next js"
+    ]
+  },
+  {
+    "term": "React",
+    "sounds_like": []
+  },
+  {
+    "term": "Flutter",
+    "sounds_like": []
+  },
+  {
+    "term": "Kotlin",
+    "sounds_like": []
+  },
+  {
+    "term": "Gradle",
+    "sounds_like": []
+  },
+  {
+    "term": "agent",
+    "sounds_like": [
+      "ejen"
+    ]
+  },
+  {
+    "term": "Android",
+    "sounds_like": []
+  },
+  {
+    "term": "Windows",
+    "sounds_like": []
+  },
+  {
+    "term": "Linux",
+    "sounds_like": []
+  },
+  {
+    "term": "WordPress",
+    "sounds_like": []
+  },
+  {
+    "term": "Anomalyco",
+    "sounds_like": []
+  },
+  {
+    "term": "STT",
+    "sounds_like": []
+  },
+  {
+    "term": "DeepSeek",
+    "sounds_like": [
+      "deep seek"
+    ]
+  },
+  {
+    "term": "idle",
+    "sounds_like": [
+      "idol",
+      "idolnya"
+    ]
+  },
+  {
+    "term": "Google",
+    "sounds_like": []
+  },
+  {
+    "term": "Apache",
+    "sounds_like": []
+  },
+  {
+    "term": "WiFi",
+    "sounds_like": []
+  },
+  {
+    "term": "Crypto",
+    "sounds_like": []
+  },
+  {
+    "term": "Premiere",
+    "sounds_like": []
+  },
+  {
+    "term": "Tutorial",
+    "sounds_like": [
+      "taterial"
+    ]
+  }
+]

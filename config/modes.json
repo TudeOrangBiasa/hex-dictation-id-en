@@ -1,0 +1,64 @@
+[
+  {
+    "applications": [
+      "bb"
+    ],
+    "browser_hosts": [],
+    "name": "BB vocabulary priority",
+    "post_processing": {
+      "deadline_seconds": 30,
+      "enabled": false,
+      "model": null,
+      "prompt": "Rewrite the transcript into clear, natural text while preserving the speaker's intended meaning.",
+      "variant": null
+    },
+    "replacements": [],
+    "transformations": [
+      "deterministic-enhance"
+    ],
+    "vocabulary": [
+      "Google",
+      {
+        "sounds_like": [
+          "deep seek"
+        ],
+        "term": "DeepSeek"
+      },
+      {
+        "sounds_like": [
+          "taterial"
+        ],
+        "term": "Tutorial"
+      },
+      "Flutter",
+      "Kotlin",
+      "Python",
+      "PHP",
+      "Apache",
+      "WiFi",
+      "Crypto",
+      "Premiere",
+      "TypeScript",
+      "JavaScript",
+      "Node.js",
+      {
+        "sounds_like": [
+          "next js"
+        ],
+        "term": "Next.js"
+      },
+      {
+        "sounds_like": [
+          "idol",
+          "idolnya"
+        ],
+        "term": "idle"
+      },
+      "Android",
+      "Linux",
+      "Windows",
+      "STT",
+      "Anomalyco"
+    ]
+  }
+]

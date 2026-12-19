@@ -1,0 +1,51 @@
+{
+  "applications": [],
+  "browser_hosts": [],
+  "name": "Global",
+  "post_processing": {
+    "deadline_seconds": 30,
+    "enabled": false,
+    "model": null,
+    "prompt": "Rewrite the transcript into clear, natural text while preserving the speaker's intended meaning.",
+    "variant": null
+  },
+  "replacements": [
+    {
+      "matched_phrase": "nge-prom",
+      "output": "nge-prompt"
+    },
+    {
+      "matched_phrase": "nge-promp",
+      "output": "nge-prompt"
+    },
+    {
+      "matched_phrase": "open code",
+      "output": "OpenCode"
+    },
+    {
+      "matched_phrase": "Open Code",
+      "output": "OpenCode"
+    },
+    {
+      "matched_phrase": "home lab",
+      "output": "homelab"
+    },
+    {
+      "matched_phrase": "mac book",
+      "output": "MacBook"
+    },
+    {
+      "matched_phrase": "Mac Book",
+      "output": "MacBook"
+    },
+    {
+      "matched_phrase": "ngeprom",
+      "output": "nge-prompt"
+    },
+    {
+      "matched_phrase": "deep seek",
+      "output": "DeepSeek"
+    }
+  ],
+  "transformations": []
+}
