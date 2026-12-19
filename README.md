@@ -28,6 +28,7 @@ Same inputs, before and after the tuning, detailed in [docs/measurement-report.m
 | Metric | Before | After | Change |
 | --- | --- | --- | --- |
 | Word errors on 3 benchmark clips (strict, 70 target words) | 18 errors (25.7%) | 8 errors (11.4%) | **-55.6%** |
+| Simulated dictation path on the same clips (replacements + transform) | 8 errors strict / 6 case-insensitive | 6 strict / 2 case-insensitive | **91.4% strict, 97.1% case-insensitive correct** |
 | Dictation turnaround, rewrite era vs deterministic era | median 13.42 s | median 1.13 s | **-91.6%** |
 | Text processing step alone | 10,449 ms median (model rewrite) | 0 to 5 ms (deterministic transform) | milliseconds |
 | Transform cost at the 48 KiB hard limit | n/a | ~9 to 17 ms (Node proxy) | budget is 1000 ms |

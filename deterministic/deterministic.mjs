@@ -18,6 +18,35 @@ const CLASS_A = new Map(Object.entries({
   gemini: "Gemini",
   ios: "iOS",
   qwen3: "Qwen3",
+  google: "Google",
+  apache: "Apache",
+  docker: "Docker",
+  kubernetes: "Kubernetes",
+  mysql: "MySQL",
+  postgresql: "PostgreSQL",
+  redis: "Redis",
+  mongodb: "MongoDB",
+  supabase: "Supabase",
+  firebase: "Firebase",
+  cloudflare: "Cloudflare",
+  nginx: "Nginx",
+  laravel: "Laravel",
+  python: "Python",
+  typescript: "TypeScript",
+  javascript: "JavaScript",
+  nodejs: "Node.js",
+  flutter: "Flutter",
+  kotlin: "Kotlin",
+  gradle: "Gradle",
+  android: "Android",
+  linux: "Linux",
+  anthropic: "Anthropic",
+  copilot: "Copilot",
+  wordpress: "WordPress",
+  premiere: "Premiere",
+  php: "PHP",
+  macos: "macOS",
+  vscode: "VS Code",
 }))
 
 const CLASS_B_CAPITAL = new Map(Object.entries({
@@ -316,6 +345,631 @@ function passFiller(tokens) {
   return tokens
 }
 
+export const MAX_SEGMENT_WORDS = 700
+export const MAX_TOKEN_LEN = 32
+export const MIN_TOKEN_LEN = 12
+export const MIN_PIECE_LEN = 4
+export const MAX_PIECE_LEN = 12
+export const MIN_PIECES = 3
+export const MAX_PIECES = 4
+
+export const SEGMENT_WORDS = [
+"adalah",
+"agak",
+"agent",
+"agents",
+"akan",
+"akses",
+"aman",
+"ambil",
+"android",
+"aneh",
+"anomaly",
+"anomalyco",
+"anthropic",
+"anti",
+"apa",
+"apache",
+"apakah",
+"aplikasi",
+"arena",
+"atau",
+"awal",
+"baca",
+"backend",
+"bagi",
+"bagian",
+"bagus",
+"bahan",
+"bahasa",
+"bahkan",
+"bakal",
+"bali",
+"banget",
+"bantu",
+"banyak",
+"baru",
+"base",
+"bebas",
+"beberapa",
+"beda",
+"belajar",
+"beli",
+"belum",
+"benar",
+"beneran",
+"berapa",
+"berarti",
+"better",
+"biar",
+"biasa",
+"biasanya",
+"bibi",
+"bikin",
+"bilang",
+"bisa",
+"bisnis",
+"blog",
+"bni",
+"board",
+"boleh",
+"book",
+"bots",
+"brain",
+"brand",
+"browser",
+"buat",
+"buka",
+"bukan",
+"button",
+"butuh",
+"cara",
+"caranya",
+"card",
+"cari",
+"chart",
+"chat",
+"chatgpt",
+"check",
+"child",
+"chrome",
+"claude",
+"cloudflare",
+"coba",
+"code",
+"codex",
+"coding",
+"contoh",
+"copilot",
+"crypto",
+"cukup",
+"cuma",
+"cursor",
+"daftar",
+"dalam",
+"dapat",
+"dari",
+"dashboard",
+"data",
+"database",
+"daun",
+"deck",
+"deep",
+"deepseek",
+"delete",
+"demo",
+"dengan",
+"desain",
+"design",
+"desktop",
+"detail",
+"development",
+"dimana",
+"dipakai",
+"diperbaiki",
+"disini",
+"docker",
+"docs",
+"documentation",
+"domain",
+"dong",
+"download",
+"dulu",
+"ekspresif",
+"email",
+"emang",
+"emil",
+"enak",
+"endpoint",
+"enggak",
+"entah",
+"enya",
+"expressive",
+"extension",
+"figure",
+"file",
+"firebase",
+"fitur",
+"flow",
+"flutter",
+"fokus",
+"fokusnya",
+"folder",
+"font",
+"form",
+"format",
+"free",
+"full",
+"ganti",
+"gemini",
+"gimana",
+"git",
+"github",
+"gitlab",
+"gmail",
+"good",
+"google",
+"gradle",
+"gravity",
+"guard",
+"habis",
+"halaman",
+"handle",
+"hari",
+"harness",
+"harus",
+"hasilnya",
+"hello",
+"hex",
+"homelab",
+"hub",
+"idle",
+"image",
+"indonesia",
+"informasi",
+"information",
+"inggris",
+"install",
+"intinya",
+"ios",
+"istilah",
+"jadi",
+"jangan",
+"jarang",
+"java",
+"javascript",
+"jelek",
+"journey",
+"juga",
+"kadang",
+"kalau",
+"kali",
+"kalo",
+"kamu",
+"karena",
+"kasih",
+"kata",
+"katanya",
+"kaya",
+"kayak",
+"kedua",
+"kelar",
+"kenapa",
+"kira",
+"kita",
+"kode",
+"konteks",
+"kotlin",
+"kubernetes",
+"kurang",
+"lab",
+"lagi",
+"lain",
+"lama",
+"langsung",
+"laporan",
+"laravel",
+"large",
+"lebih",
+"lewat",
+"liat",
+"lihat",
+"link",
+"linux",
+"lite",
+"live",
+"login",
+"look",
+"lumayan",
+"lupa",
+"mac",
+"macam",
+"macbook",
+"machine",
+"mahal",
+"make",
+"maksud",
+"maksudnya",
+"malah",
+"males",
+"mana",
+"management",
+"manajemen",
+"manual",
+"maria",
+"mariadb",
+"masalah",
+"masih",
+"masing",
+"masuk",
+"mata",
+"material",
+"memory",
+"menggunakan",
+"menurut",
+"mereka",
+"micro",
+"microsoft",
+"minimal",
+"minta",
+"misalnya",
+"mobile",
+"mode",
+"model",
+"models",
+"mongo",
+"mongodb",
+"muncul",
+"mungkin",
+"mysql",
+"nama",
+"namanya",
+"nanti",
+"native",
+"next",
+"nextjs",
+"nggak",
+"nginx",
+"ngomong",
+"nice",
+"node",
+"nodejs",
+"open",
+"openai",
+"opencode",
+"orang",
+"outcome",
+"outlook",
+"page",
+"pakai",
+"pake",
+"paling",
+"parallel",
+"paste",
+"peduli",
+"penting",
+"perbaiki",
+"performance",
+"perlu",
+"pernah",
+"persona",
+"pertama",
+"php",
+"pinterest",
+"pitch",
+"planning",
+"plugin",
+"podman",
+"pokoknya",
+"postgre",
+"postgresql",
+"potato",
+"premiere",
+"press",
+"principle",
+"product",
+"produk",
+"project",
+"prom",
+"proof",
+"punya",
+"python",
+"rapi",
+"rata",
+"react",
+"redis",
+"referensi",
+"repo",
+"research",
+"review",
+"reviewer",
+"rewrite",
+"rust",
+"safari",
+"saja",
+"salah",
+"sama",
+"sampai",
+"sana",
+"sandbox",
+"satu",
+"saya",
+"screen",
+"screenshot",
+"script",
+"search",
+"sebagai",
+"sebenarnya",
+"sebuah",
+"second",
+"sedikit",
+"seek",
+"segala",
+"sekali",
+"sekarang",
+"semua",
+"semuanya",
+"sendiri",
+"seperti",
+"sering",
+"server",
+"sesuai",
+"setup",
+"shape",
+"share",
+"silahkan",
+"sisanya",
+"skill",
+"skills",
+"slash",
+"slop",
+"slope",
+"soal",
+"soalnya",
+"source",
+"spawn",
+"speech",
+"sqlite",
+"stack",
+"start",
+"stock",
+"store",
+"stt",
+"sudah",
+"suka",
+"supabase",
+"support",
+"suruh",
+"swarm",
+"switch",
+"tadi",
+"tahu",
+"tanpa",
+"tanya",
+"tapi",
+"taste",
+"template",
+"terima",
+"terlalu",
+"terraform",
+"terus",
+"test",
+"text",
+"tidak",
+"tinggal",
+"titik",
+"today",
+"tolong",
+"tools",
+"transcribe",
+"trigger",
+"tugas",
+"tugasnya",
+"tunneling",
+"turbo",
+"tutorial",
+"type",
+"typescript",
+"udah",
+"unix",
+"untuk",
+"update",
+"upgrade",
+"upload",
+"usah",
+"user",
+"vault",
+"verification",
+"vocabulary",
+"vscode",
+"warna",
+"wawancara",
+"whatsapp",
+"whisper",
+"wifi",
+"windows",
+"word",
+"wordpress",
+"worker",
+"workspace",
+"yaitu",
+"yang",
+]
+const SEG_SET = new Set(SEGMENT_WORDS.map((w) => w.toLowerCase()))
+
+// Ejaan kanonik nama diri per potongan, salinan kelas A dari transform aktif.
+const PROPER = new Map(Object.entries({
+  github: "GitHub",
+  gitlab: "GitLab",
+  opencode: "OpenCode",
+  macbook: "MacBook",
+  whatsapp: "WhatsApp",
+  deepseek: "DeepSeek",
+  whisper: "Whisper",
+  claude: "Claude",
+  cursor: "Cursor",
+  gemini: "Gemini",
+  ios: "iOS",
+  qwen3: "Qwen3",
+}))
+
+// Token utuh yang sudah merupakan nama vocabulary, jangan pernah dipecah.
+const KNOWN_WHOLE = new Set([
+  "opencode", "github", "gitlab", "macbook", "whatsapp", "deepseek",
+  "chatgpt", "openai", "postgresql", "mariadb", "mongodb", "sqlite",
+  "mysql", "cloudflare", "typescript", "javascript", "wordpress",
+  "anomalyco", "pstack", "homelab", "supabase", "firebase", "podman",
+  "kubernetes", "docker",
+])
+
+// Potongan jangkar: minimal satu potongan hasil segmentasi harus nama produk
+// kelas A. Tanpa jangkar ini, GuideProductController dan ShowMeYourWork akan
+// lolos sebagai tiga kata Inggris biasa, padahal di history keduanya adalah
+// nama identifier yang sengaja diucapkan sebagai satu token.
+const ANCHOR_PIECES = new Set([
+  "github", "gitlab", "opencode", "macbook", "whatsapp", "deepseek",
+  "whisper", "claude", "cursor", "gemini",
+])
+
+const SUFFIX_GUARD = /(nya|lah|kah|tah|ku|mu)$/i
+
+function internalCaps(token) {
+  let n = 0
+  for (let i = 1; i < token.length; i++) {
+    if (token[i] >= "A" && token[i] <= "Z") n++
+  }
+  return n
+}
+
+// DP segmentasi atas satu token.
+// Kompleksitas per token kandidat: O(L * K) dengan L panjang token dan
+// K = MAX_PIECE_LEN - MIN_PIECE_LEN + 1 = 9 pilihan panjang potongan,
+// masing masing lookup himpunan O(1). Token dibatasi MAX_TOKEN_LEN = 32,
+// jadi biaya atas per token adalah 32 * 9 = 288 lookup. Token yang lolos
+// gate awal hanya yang panjangnya 12 sampai 32 dan tidak dikenal, sehingga
+// untuk teks dictation normal hanya nol atau sangat sedikit token yang masuk DP.
+export function segmentWord(token, options = {}) {
+  const exclusion = options.exclusion ?? null
+  const requireAnchor = options.requireAnchor ?? true
+  const fail = (reason, tier = null) => ({ token, pieces: null, tier, reason })
+  if (typeof token !== "string" || token.length === 0) return fail("empty")
+  if (token.length > MAX_TOKEN_LEN) return fail("too_long")
+  if (token.length < MIN_TOKEN_LEN) return fail("too_short")
+  if (!/^[A-Za-z]+$/.test(token)) return fail("non_alpha")
+  const lower = token.toLowerCase()
+  if (KNOWN_WHOLE.has(lower) || PROPER.has(lower)) return fail("known_proper")
+  if (exclusion && exclusion.has(lower)) return fail("known_lexicon")
+  if (SUFFIX_GUARD.test(token)) return fail("suffix_guard")
+
+  let tier = null
+  if (internalCaps(token) >= 2 && token !== token.toUpperCase()) tier = "camel"
+  else if (token === lower) tier = "lower"
+  else return fail("single_cap_or_all_caps")
+
+  const L = token.length
+  const dp = new Array(L + 1).fill(null)
+  dp[L] = { count: 0, ways: 1, nextLen: 0 }
+  for (let i = L - 1; i >= 0; i--) {
+    let best = null
+    for (let len = MIN_PIECE_LEN; len <= MAX_PIECE_LEN && i + len <= L; len++) {
+      const rest = dp[i + len]
+      if (!rest) continue
+      if (!SEG_SET.has(lower.slice(i, i + len))) continue
+      const cand = { count: rest.count + 1, ways: rest.ways, nextLen: len }
+      if (!best || cand.count < best.count) best = cand
+      else if (cand.count === best.count) best.ways = Math.min(2, best.ways + cand.ways)
+    }
+    dp[i] = best
+  }
+  if (!dp[0]) return fail("no_path", tier)
+  if (dp[0].ways > 1) return fail("ambiguous", tier)
+  if (dp[0].count < MIN_PIECES || dp[0].count > MAX_PIECES) return fail("piece_count", tier)
+
+  const rawPieces = []
+  for (let i = 0; i < L;) {
+    const len = dp[i].nextLen
+    rawPieces.push(token.slice(i, i + len))
+    i += len
+  }
+  if (requireAnchor && !rawPieces.some((p) => ANCHOR_PIECES.has(p.toLowerCase()))) {
+    return fail("no_anchor", tier)
+  }
+  const pieces = rawPieces.map((p) => PROPER.get(p.toLowerCase()) ?? p)
+  return { token, pieces, tier, reason: "segmented" }
+}
+
+const WORD_RE = /[\p{L}\p{N}]+(?:[.\-][\p{L}\p{N}]+)*/gu
+
+function backtickParityPrefix(text) {
+  const prefix = new Int32Array(text.length + 1)
+  for (let i = 0; i < text.length; i++) prefix[i + 1] = prefix[i] + (text[i] === "`" ? 1 : 0)
+  return prefix
+}
+
+function isLocked(text, matchIndex, matchEnd, backtickPrefix) {
+  if (backtickPrefix[matchIndex] % 2 === 1) return true
+  if (text.slice(matchEnd, matchEnd + 3) === "://") return true
+  const before = text.slice(0, matchIndex)
+  const spanStart = Math.max(before.lastIndexOf(" "), before.lastIndexOf("\n"), before.lastIndexOf("\t"))
+  if (before.slice(spanStart).includes("://")) return true
+  return false
+}
+
+function onlySpaceBetween(text, aEnd, bStart) {
+  return text.slice(aEnd, bStart) === " "
+}
+
+// Aturan frasa model, kelas bukti klip. Urutan whisper large vault hanya
+// ditulis ulang menjadi Whisper Large V3 Turbo bila konteks sesudahnya
+// memuat turbo (dengan atau tanpa angka 3 atau v3). Tanpa konteks turbo,
+// bentuk tersegmentasi dibiarkan apa adanya. Aturan ini dinilai di laporan
+// swarm6/03-segmenter.md dan belum layak naik tanpa konfirmasi ejaan kanonik.
+function applyPhraseRules(text, phraseFires) {
+  const matches = [...text.matchAll(WORD_RE)]
+  const lowers = matches.map((m) => m[0].toLowerCase())
+  const replacements = []
+  for (let i = 0; i + 2 < matches.length; i++) {
+    if (lowers[i] !== "whisper" || lowers[i + 1] !== "large" || lowers[i + 2] !== "vault") continue
+    if (!onlySpaceBetween(text, matches[i].index + matches[i][0].length, matches[i + 1].index)) continue
+    if (!onlySpaceBetween(text, matches[i + 1].index + matches[i + 1][0].length, matches[i + 2].index)) continue
+    let consumed = 0
+    const n1 = lowers[i + 3]
+    const n2 = lowers[i + 4]
+    if ((n1 === "3" || n1 === "v3") && n2 === "turbo" && onlySpaceBetween(text, matches[i + 2].index + matches[i + 2][0].length, matches[i + 3].index) && onlySpaceBetween(text, matches[i + 3].index + matches[i + 3][0].length, matches[i + 4].index)) consumed = 2
+    else if (n1 === "turbo" && onlySpaceBetween(text, matches[i + 2].index + matches[i + 2][0].length, matches[i + 3].index)) consumed = 1
+    if (!consumed) continue
+    const start = matches[i].index
+    const end = matches[i + 3 + consumed - 1].index + matches[i + 3 + consumed - 1][0].length
+    replacements.push({ start, end, text: "Whisper Large V3 Turbo", from: text.slice(start, end) })
+    i += 2 + consumed
+  }
+  if (!replacements.length) return text
+  let rebuilt = ""
+  let cursor = 0
+  for (const r of replacements) {
+    phraseFires.push({ from: r.from, to: r.text })
+    rebuilt += text.slice(cursor, r.start) + r.text
+    cursor = r.end
+  }
+  return rebuilt + text.slice(cursor)
+}
+
+
+function applySegmentationPass(text) {
+  const backtickPrefix = backtickParityPrefix(text)
+  let out = text.replace(WORD_RE, (word, ...rest) => {
+    const offset = rest[rest.length - 2]
+    if (word.length < MIN_TOKEN_LEN || word.length > MAX_TOKEN_LEN) return word
+    if (isLocked(text, offset, offset + word.length, backtickPrefix)) return word
+    const r = segmentWord(word, {})
+    if (!r.pieces) return word
+    return r.pieces.join(" ")
+  })
+  const phraseFires = []
+  out = applyPhraseRules(out, phraseFires)
+  return out
+}
+
 export function deterministicEnhance(text, context = {}) {
   if (!text || !text.trim()) return text
   const app = String(context?.application ?? "").toLowerCase()
@@ -330,6 +984,7 @@ export function deterministicEnhance(text, context = {}) {
   tokens = passFiller(tokens)
   let out = tokens.map((t) => t.v).join("")
   out = out.replace(/[ \t]{2,}/g, " ").replace(/^\s+/, (m) => (m.includes("\n") ? m : ""))
+  out = applySegmentationPass(out)
   if (out.length > 48 * 1024) return text
   return out
 }

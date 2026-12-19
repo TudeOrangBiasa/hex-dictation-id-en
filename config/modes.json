@@ -58,7 +58,30 @@
       "Linux",
       "Windows",
       "STT",
-      "Anomalyco"
+      "Anomalyco",
+      {
+        "sounds_like": [
+          "suam",
+          "miswarm"
+        ],
+        "term": "swarm"
+      },
+      {
+        "sounds_like": [
+          "supejen"
+        ],
+        "term": "subagent"
+      },
+      {
+        "sounds_like": [
+          "anti-graffiti",
+          "anti graffiti",
+          "anti graffit",
+          "anti-graffitti",
+          "anti-gravt"
+        ],
+        "term": "Antigravity"
+      }
     ]
   }
 ]

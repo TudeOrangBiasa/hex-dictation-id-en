@@ -45,6 +45,18 @@
     {
       "matched_phrase": "deep seek",
       "output": "DeepSeek"
+    },
+    {
+      "matched_phrase": "second brand",
+      "output": "Second Brain"
+    },
+    {
+      "matched_phrase": "promkan",
+      "output": "promptkan"
+    },
+    {
+      "matched_phrase": "promnya",
+      "output": "promptnya"
     }
   ],
   "transformations": []

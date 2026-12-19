@@ -54,13 +54,15 @@
   {
     "term": "homelab",
     "sounds_like": [
-      "home lab"
+      "home lab",
+      "homelapse"
     ]
   },
   {
     "term": "MacBook",
     "sounds_like": [
-      "mac book"
+      "mac book",
+      "micbook"
     ]
   },
   {
@@ -296,6 +298,29 @@
     "term": "Tutorial",
     "sounds_like": [
       "taterial"
+    ]
+  },
+  {
+    "term": "Antigravity",
+    "sounds_like": [
+      "anti-graffiti",
+      "anti graffiti",
+      "anti graffit",
+      "anti-graffitti",
+      "anti-gravt"
+    ]
+  },
+  {
+    "term": "swarm",
+    "sounds_like": [
+      "suam",
+      "miswarm"
+    ]
+  },
+  {
+    "term": "subagent",
+    "sounds_like": [
+      "supejen"
     ]
   }
 ]

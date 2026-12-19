@@ -27,7 +27,7 @@ From the repo root:
 ```bash
 python3 install.py                     # dry-run plan
 python3 install.py --apply             # writes, backs up first
-node deterministic/test-deterministic.mjs   # expect 28 pass, 0 fail
+node deterministic/test-deterministic.mjs   # expect 34 pass, 0 fail
 ```
 
 What --apply does, in order: installs `deterministic/hex.config.ts` to `~/.config/hex/` (backing up any existing config to `hex.config.pre-install-backup.ts`), validates with `hex commands check`, backs up settings and vocabulary to `backups/install-<timestamp>.json`, merges `vocabulary/shared-terms.json`, enables `labs.sound_alike_vocabulary` and `labs.tech_words`, sets `vocabulary_boost` to `strong`, merges replacements into `dictation_processing.default_mode`, installs the `BB vocabulary priority` mode from `config/modes.json`, then verifies.
@@ -84,10 +84,10 @@ Restore the config backup if the transform itself must go: `cp ~/.config/hex/hex
 | `install.py` | The only supported installer. Dry-run by default. |
 | `config/default-mode.json` | Global mode: 9 replacements, rewrite off. |
 | `config/modes.json` | BB vocabulary priority mode: 22 priority terms, transform on, rewrite off. |
-| `vocabulary/shared-terms.json` | 61 shared starter terms with sounds-like spellings. Personal terms from the reference installation are not shipped; add your own on your machine. |
+| `vocabulary/shared-terms.json` | 65 shared starter terms with sounds-like spellings. Personal terms from the reference installation are not shipped; add your own on your machine. |
 | `deterministic/deterministic.mjs` | Tested transform logic (source of truth). |
 | `deterministic/hex.config.ts` | Same logic packaged for Hex QuickJS. Generated from the mjs; keep in sync. |
-| `deterministic/test-deterministic.mjs` | 28 cases including negatives that must not change. |
+| `deterministic/test-deterministic.mjs` | 34 cases including negatives that must not change. |
 | `docs/architecture.md` | Pipeline layers, Big-O, prompt budget policy. |
 | `docs/measurement-report.md` | Before/after quality and latency numbers, with limits. |
 | `docs/lexicons.md` | CMUdict, Indonesian lexicons, MSWC findings. |

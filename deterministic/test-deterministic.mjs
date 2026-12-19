@@ -4,7 +4,7 @@ const BB = { application: "bb" }
 const cases = [
   // P1 kelas A
   ["tolong cek github sama opencode sekarang", "tolong cek GitHub sama OpenCode sekarang"],
-  ["commit ke gitlab lewat vscode", "commit ke GitLab lewat vscode"],
+  ["commit ke gitlab lewat vscode", "commit ke GitLab lewat VS Code"],
   ["dia pakai whisper large v3 turbo", "dia pakai Whisper large v3 turbo"],
   // P2 kelas B kapital bersyarat
   ["terus Rush sama Rusty itu", "terus Rust sama Rust itu"],
@@ -38,6 +38,14 @@ const cases = [
   ["file dengan .dmg dibuka", "file dengan .dmg dibuka"],
   ["di .myid-nya disimpan", "di .myid-nya disimpan"],
   ["Enggak, enggak, enggak, itu salah", "Enggak, itu salah"],
+  // Kelas A casing diperluas swarm6: nama produk umum, windows dan react tetap kata biasa
+  ["pakai google apache docker kubernetes sekarang", "pakai Google Apache Docker Kubernetes sekarang"],
+  ["python typescript javascript nodejs flutter kotlin sekarang", "Python TypeScript JavaScript Node.js Flutter Kotlin sekarang"],
+  ["buka windows itu lalu react", "buka windows itu lalu react"],
+  // Segmentasi token gabungan berjangkar dengan konteks turbo
+  ["model WhisperLargeVault 3 Turbo itu", "model Whisper Large V3 Turbo itu"],
+  ["kata bagaimana sesudahnya daripada itu", "kata bagaimana sesudahnya daripada itu"],
+  ["taruh `WhisperLargeVault` di kode", "taruh `WhisperLargeVault` di kode"],
 ]
 
 let pass = 0

@@ -43,6 +43,19 @@ Replicating Hex's `prompt_terms` algorithm exactly (verified against its own sou
 
 Cut terms are not dead: sounds-like corrections and sound-alike still apply after transcription. They only lose Whisper prompt priming.
 
+## Simulated dictation path after the segmentation pass
+
+Applying the live replacements and the deterministic transform offline to fresh `hex transcribe` output for the same three clips (this simulates the dictation path; the file path itself never runs those layers):
+
+| Definition | File path only | With replacements + transform | Remaining errors |
+| --- | --- | --- | --- |
+| Strict | 8 edits (88.6% correct) | 6 edits (91.4%) | Canonical casing on `Large V3 Turbo` and `Vocabulary`, plus one deliberate split-name example in the clip 3 target |
+| Case-insensitive | 6 edits (91.4%) | 2 edits (97.1%) | Only the deliberate split-name example in clip 3 |
+
+The segmentation pass (anchored dynamic-programming split of unknown 12 to 32 character tokens into 3 to 4 dictionary pieces, with a closed suffix guard) fixed the merged token `WhisperLargeVault` on clip 1 and produced zero false splits across 678 history entries and 71 frozen negative lines. Typical-dictation cost measured 0.012 to 0.022 ms extra per call in a Node proxy.
+
+Ceiling analysis on 678 real dictation entries (24,653 final-text words): 163 firm error units remain visible (0.66 per 100 words). Perfect deterministic fixing of every text-recoverable class would leave 37 units (0.15 per 100 words, a 99.85% visible-word ceiling on that history). That ceiling counts only errors visible in text; plausible substitutions and dropped words leave no signal, so it is an upper bound on visible accuracy, not a promise. On the strict clip metric, 99% would require zero edits in 70 words, which casing conventions alone prevent.
+
 ## What was measured and rejected
 
 - Model rewrite through OpenCode (two models, live calls): improved structure on long prompts, preserved meaning on tested samples, but cost 5.9 to 32.1 seconds via CLI and 1.6 to 28.3 seconds in Hex logs, with free-tier quota exhausted during testing. Removed by user decision.
